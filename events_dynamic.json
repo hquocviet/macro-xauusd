@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "date": "2026-12-11",
+  "time": "14:00",
+  "tz": "America/New_York",
+  "impact": "TB",
+  "title": "Fed: Thống đốc Fed Christopher J. Waller — Thảo luận (có hỏi đáp): Payments",
+  "note": "At the Atlantic Council's 2026 Transatlantic Forum on GeoEconomics, Miami, Fla.. Giờ gốc ET theo lịch Fed.",
+  "links": [
+   "https://www.federalreserve.gov/newsevents/calendar.htm",
+   "https://www.atlanticcouncil.org/event/2026-transatlantic-forum-on-geoeconomics/"
+  ],
+  "verified": true,
+  "source": "fed_json"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "14:15",
+  "tz": "America/New_York",
+  "impact": "TB",
+  "title": "Fed: Thống đốc Fed Lisa D. Cook — Phát biểu: Continuous Improvement in Financial Stability Analysis",
+  "note": "At A Conversation with Governor Lisa D. Cook hosted by the New York Association for Business Economics (NYABE), New York, N.Y.. Giờ gốc ET theo lịch Fed.",
+  "links": [
+   "https://www.federalreserve.gov/newsevents/calendar.htm"
+  ],
+  "verified": true,
+  "source": "fed_json"
+ }
+]
