@@ -25,5 +25,45 @@
   ],
   "verified": true,
   "source": "fed_json"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "07:00",
+  "tz": "America/New_York",
+  "impact": "TB",
+  "title": "Fed: Phó Chủ tịch Fed (Giám sát) Michelle W. Bowman — Phát biểu: Opening Remarks (via pre-recorded video)",
+  "note": "At the Financial Stability Board Modernisation Virtual Outreach (Virtual). Giờ gốc ET theo lịch Fed.",
+  "links": [
+   "https://www.federalreserve.gov/newsevents/calendar.htm"
+  ],
+  "verified": true,
+  "source": "fed_json"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "10:00",
+  "tz": "America/New_York",
+  "impact": "CAO",
+  "title": "Fed: Phó Chủ tịch Fed (Giám sát) Michelle W. Bowman — Điều trần Quốc hội: Hearing on Oversight of Prudential Regulators",
+  "note": "Before the U.S. Senate Committee on Banking, Housing, and Urban Affairs. Giờ gốc ET theo lịch Fed.",
+  "links": [
+   "https://www.federalreserve.gov/newsevents/calendar.htm",
+   "https://www.banking.senate.gov/"
+  ],
+  "verified": true,
+  "source": "fed_json"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "09:00",
+  "tz": "America/New_York",
+  "impact": "TB",
+  "title": "Fed: Phó Chủ tịch Fed (Giám sát) Michelle W. Bowman — Phát biểu: Monetary Policy and Supervision and Regulation",
+  "note": "At the Yale CEO Summit, New York, N.Y.. Giờ gốc ET theo lịch Fed.",
+  "links": [
+   "https://www.federalreserve.gov/newsevents/calendar.htm"
+  ],
+  "verified": true,
+  "source": "fed_json"
  }
 ]
