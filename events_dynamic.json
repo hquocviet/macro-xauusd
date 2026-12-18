@@ -1,14 +1,13 @@
 [
  {
-  "date": "2026-12-16",
-  "time": "09:00",
+  "date": "2026-12-18",
+  "time": "11:00",
   "tz": "America/New_York",
   "impact": "TB",
-  "title": "Fed: Phó Chủ tịch Fed (Giám sát) Michelle W. Bowman — Phát biểu: Monetary Policy and Supervision and Regulation",
-  "note": "At the Yale CEO Summit, New York, N.Y.. Giờ gốc ET theo lịch Fed.",
+  "title": "Fed: Phó Chủ tịch Fed (Giám sát) Michelle W. Bowman — Panel Discussion: Supervision and Regulation",
+  "note": "At the Policy Roundtable: A discussion with federal and state financial regulators and industry leaders, Little Rock, Ark.. Giờ gốc ET theo lịch Fed.",
   "links": [
-   "https://www.federalreserve.gov/newsevents/calendar.htm",
-   "https://www.youtube.com/watch?v=NHMgQdgGyRM"
+   "https://www.federalreserve.gov/newsevents/calendar.htm"
   ],
   "verified": true,
   "source": "fed_json"
