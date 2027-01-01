@@ -76,6 +76,16 @@ Giờ **Việt Nam (UTC+7)**. 🔴 = ảnh hưởng CAO, 🟠 = TRUNG BÌNH, �
 | Thứ Ba 29/12 | 22:00 | 🟠 (?) | Niềm tin tiêu dùng Conference Board T12 (Mỹ) | Ngày ước tính. | [Conference Board](https://www.conference-board.org/research/consumer-confidence) · [Investing](https://www.investing.com/economic-calendar/cb-consumer-confidence-48) |
 | Thứ Năm 31/12 | 20:30 | 🟠 | Đơn xin trợ cấp thất nghiệp lần đầu (Mỹ) |  | [DOL (PDF)](https://www.dol.gov/ui/data.pdf) · [Investing](https://www.investing.com/economic-calendar/initial-jobless-claims-294) |
 
+## Tháng 01/2027
+
+| Ngày (VN) | Giờ VN | Mức | Sự kiện | Ghi chú | Link kiểm tra |
+|---|---|---|---|---|---|
+| Thứ Hai 04/01 | 20:00 | 🟠 | Fed: Thống đốc Fed Michael S. Barr — Panel Discussion: Artificial Intelligence: Implications for Productivity, Growth, and Policy | At the 2027 Allied Social Science Associations Meeting, hosted by the American Economic Association (AEA), Washington, D.C.. Giờ gốc ET theo lịch Fed. | [link](https://www.federalreserve.gov/newsevents/calendar.htm) |
+| Thứ Ba 05/01 | 02:30 (đêm 04/01 giờ Mỹ) | 🟠 | Fed: Thống đốc Fed Lisa D. Cook — Panel Discussion: How Generative AI is Transforming the Practice of Economics | At the National Association for Business Economics (NABE) Panel: "The AI-Augmented Economist: How Generative AI Is Transforming the Practice of Economics," Washington, D.C.. Giờ gốc ET theo lịch Fed. | [link](https://www.federalreserve.gov/newsevents/calendar.htm) |
+| Thứ Tư 06/01 | 21:25 | 🟠 | Fed: Phó Chủ tịch Fed Philip N. Jefferson — Phát biểu: Welcoming Remarks | At the Federal Reserve Day-After Conference on Financial Markets and Institutions, Washington, D.C.. Giờ gốc ET theo lịch Fed. | [link](https://www.federalreserve.gov/newsevents/calendar.htm) · [link](https://www.youtube.com/federalreserve) |
+| Thứ Năm 07/01 | 05:00 (đêm 06/01 giờ Mỹ) | 🟠 | Fed: Phó Chủ tịch Fed (Giám sát) Michelle W. Bowman — Thảo luận (có hỏi đáp): To be announced. | At the California Bankers Association’s 2027 Bank Presidents Seminar (virtual). Giờ gốc ET theo lịch Fed. | [link](https://www.federalreserve.gov/newsevents/calendar.htm) |
+| Thứ Sáu 08/01 | 00:00 (đêm 07/01 giờ Mỹ) | 🟠 | Fed: Phó Chủ tịch Fed Philip N. Jefferson — Phát biểu: How Bank Lending Practices Inform Monetary Policymaking | At the Senior Loan Officer Opinion Survey (SLOOS) 60th Anniversary Conference, Washington, D.C.. Giờ gốc ET theo lịch Fed. | [link](https://www.federalreserve.gov/newsevents/calendar.htm) · [link](https://www.youtube.com/federalreserve) |
+
 ## Link hữu ích chung
 
 - Lịch kinh tế tổng hợp (lọc USD, High/Medium): https://www.forexfactory.com/calendar

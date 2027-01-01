@@ -1,1 +1,69 @@
-[]
+[
+ {
+  "date": "2027-01-04",
+  "time": "08:00",
+  "tz": "America/New_York",
+  "impact": "TB",
+  "title": "Fed: Thống đốc Fed Michael S. Barr — Panel Discussion: Artificial Intelligence: Implications for Productivity, Growth, and Policy",
+  "note": "At the 2027 Allied Social Science Associations Meeting, hosted by the American Economic Association (AEA), Washington, D.C.. Giờ gốc ET theo lịch Fed.",
+  "links": [
+   "https://www.federalreserve.gov/newsevents/calendar.htm"
+  ],
+  "verified": true,
+  "source": "fed_json"
+ },
+ {
+  "date": "2027-01-04",
+  "time": "14:30",
+  "tz": "America/New_York",
+  "impact": "TB",
+  "title": "Fed: Thống đốc Fed Lisa D. Cook — Panel Discussion: How Generative AI is Transforming the Practice of Economics",
+  "note": "At the National Association for Business Economics (NABE) Panel: \"The AI-Augmented Economist: How Generative AI Is Transforming the Practice of Economics,\" Washington, D.C.. Giờ gốc ET theo lịch Fed.",
+  "links": [
+   "https://www.federalreserve.gov/newsevents/calendar.htm"
+  ],
+  "verified": true,
+  "source": "fed_json"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "09:25",
+  "tz": "America/New_York",
+  "impact": "TB",
+  "title": "Fed: Phó Chủ tịch Fed Philip N. Jefferson — Phát biểu: Welcoming Remarks",
+  "note": "At the Federal Reserve Day-After Conference on Financial Markets and Institutions, Washington, D.C.. Giờ gốc ET theo lịch Fed.",
+  "links": [
+   "https://www.federalreserve.gov/newsevents/calendar.htm",
+   "https://www.youtube.com/federalreserve"
+  ],
+  "verified": true,
+  "source": "fed_json"
+ },
+ {
+  "date": "2027-01-06",
+  "time": "17:00",
+  "tz": "America/New_York",
+  "impact": "TB",
+  "title": "Fed: Phó Chủ tịch Fed (Giám sát) Michelle W. Bowman — Thảo luận (có hỏi đáp): To be announced.",
+  "note": "At the California Bankers Association’s 2027 Bank Presidents Seminar (virtual). Giờ gốc ET theo lịch Fed.",
+  "links": [
+   "https://www.federalreserve.gov/newsevents/calendar.htm"
+  ],
+  "verified": true,
+  "source": "fed_json"
+ },
+ {
+  "date": "2027-01-07",
+  "time": "12:00",
+  "tz": "America/New_York",
+  "impact": "TB",
+  "title": "Fed: Phó Chủ tịch Fed Philip N. Jefferson — Phát biểu: How Bank Lending Practices Inform Monetary Policymaking",
+  "note": "At the Senior Loan Officer Opinion Survey (SLOOS) 60th Anniversary Conference, Washington, D.C.. Giờ gốc ET theo lịch Fed.",
+  "links": [
+   "https://www.federalreserve.gov/newsevents/calendar.htm",
+   "https://www.youtube.com/federalreserve"
+  ],
+  "verified": true,
+  "source": "fed_json"
+ }
+]
